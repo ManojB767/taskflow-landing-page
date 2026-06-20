@@ -1,0 +1,131 @@
+/* ==========================================================================
+   TASKFLOW - RESPONSIVE LAYOUT SYSTEM (MOBILE-FIRST)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. TABLET BREAKPOINT (min-width: 768px)
+   ========================================================================== */
+@media (min-width: 768px) {
+    /* --- Variables Scale --- */
+    :root {
+        --fs-xxl: 2.5rem;
+        --fs-xxxl: 3.5rem;
+        --spacing-xxl: 6rem;
+        --spacing-xxxl: 8.5rem;
+    }
+
+    /* --- Layout Elements --- */
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-xl);
+    }
+
+    /* --- Navigation / Header --- */
+    .mobile-nav-toggle {
+        display: none; /* Hide mobile menu toggle on tablet/desktop */
+    }
+
+    .main-nav {
+        display: block; /* Override hidden menu display */
+        position: static;
+        width: auto;
+        background-color: transparent;
+        border-bottom: none;
+        padding: 0;
+        box-shadow: none;
+        transform: none;
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    .main-nav__list {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--spacing-lg);
+    }
+
+    .main-nav__link {
+        padding-block: 0;
+    }
+
+    /* --- Hero Section --- */
+    .hero__container {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: center;
+        text-align: left;
+    }
+
+    .hero__actions {
+        justify-content: flex-start;
+    }
+
+    /* --- Features Section --- */
+    .features__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* --- Pricing Section --- */
+    .pricing__grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet, 3rd will wrap or can be styled */
+    }
+
+    /* --- Contact Section --- */
+    .contact-form__row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .btn--submit {
+        width: auto;
+    }
+
+    /* --- Footer --- */
+    .site-footer__container {
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+    }
+
+    .site-footer__nav-group {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ==========================================================================
+   2. DESKTOP BREAKPOINT (min-width: 1024px)
+   ========================================================================== */
+@media (min-width: 1024px) {
+    /* --- Variables Scale --- */
+    :root {
+        --fs-xxl: 3rem;
+        --fs-xxxl: 4rem;
+        --spacing-xxl: 8rem;
+        --spacing-xxxl: 11rem;
+    }
+
+    /* --- Layout Elements --- */
+    .container {
+        padding-inline: var(--spacing-xl);
+    }
+
+    /* --- Hero Section --- */
+    .hero__container {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-xxl);
+    }
+
+    /* --- Features Section --- */
+    /* Future responsive changes for hover micro-animations or layout adjustments */
+
+    /* --- Pricing Section --- */
+    .pricing__grid {
+        grid-template-columns: repeat(3, 1fr); /* Standard 3 columns layout for desktop */
+    }
+
+    /* --- Contact Section --- */
+    /* Future responsive changes for custom column maps */
+
+    /* --- Footer --- */
+    .site-footer__nav-group {
+        gap: var(--spacing-xxl);
+    }
+}
